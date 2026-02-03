@@ -1,0 +1,23 @@
+# Node dependencies (big + reinstallable)
+node_modules/
+
+# Environment secrets (API keys live here)
+.env
+
+# Logs (noise, not source code)
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.swo
+temp/
+tmp/
