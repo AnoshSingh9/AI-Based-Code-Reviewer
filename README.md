@@ -44,13 +44,14 @@ This project focuses on **real AI integration**, secure authentication, and clea
 
 ## Project Structure
 
+```
 ai-code-reviewer/
 ├── views/
-│ ├── index.ejs
-│ ├── login.ejs
-│ ├── signup.ejs
-│ ├── main.ejs
-│ └── result.ejs
+│   ├── index.ejs
+│   ├── login.ejs
+│   ├── signup.ejs
+│   ├── main.ejs
+│   └── result.ejs
 ├── ai.js
 ├── db.js
 ├── index.js
@@ -58,6 +59,7 @@ ai-code-reviewer/
 ├── .gitignore
 ├── package.json
 └── package-lock.json
+```
 
 
 ---
